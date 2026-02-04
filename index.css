@@ -1,0 +1,6 @@
+/* Base CSS for VID-A */
+@layer base {
+  body {
+    @apply bg-backgroundLight text-secondary antialiased;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "VID-A Origen de Altura",
+  "description": "Una plataforma agroecológica integral que conecta productores locales con consumidores conscientes, facilitando la comercialización de productos de alta montaña con trazabilidad y propósito social.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
